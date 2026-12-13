@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>선물이 도착했습니다!</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    body {
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      width: 100%;
+      max-width: 360px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .header {
+      background: #fee500;
+      padding: 15px;
+      font-weight: bold;
+      color: #3c1e1e;
+      font-size: 16px;
+    }
+    .content { padding: 30px 20px; }
+    .gift-icon { font-size: 80px; margin-bottom: 15px; }
+    .brand { color: #888; font-size: 13px; margin-bottom: 5px; }
+    .title { font-size: 20px; font-weight: bold; color: #222; margin-bottom: 15px; }
+    .msg {
+      background: #f9f9f9;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+    .btn {
+      background: #fee500;
+      color: #3c1e1e;
+      border: none;
+      width: 100%;
+      padding: 15px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .btn:active { transform: scale(0.98); }
+
+    /* 낚시 결과 화면 스타일 */
+    .prank-screen {
+      display: none;
+      background: #ffccd5;
+      padding: 40px 20px;
+      animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .prank-emoji { font-size: 90px; margin-bottom: 15px; }
+    .prank-title { font-size: 32px; font-weight: 900; color: #590d22; margin-bottom: 10px; }
+    .prank-sub { font-size: 18px; font-weight: bold; color: #800f2f; }
+
+    @keyframes pop {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 처음 보이는 가짜 기프티콘 화면 -->
+  <div class="card" id="giftCard">
+    <div class="header">🎁 선물이 도착했습니다</div>
+    <div class="content">
+      <div class="gift-icon">🍗</div>
+      <div class="brand">BHC 치킨</div>
+      <div class="title">뿌링클 + 콜라 1.25L</div>
+      <div class="msg">"오늘 고생 많았어! 맛있는 치킨 먹고 힘내 😊"</div>
+      <button class="btn" onclick="revealPrank()">선물함에서 받기</button>
+    </div>
+  </div>
+
+  <!-- 버튼 누르면 나오는 반전 화면 -->
+  <div class="card prank-screen" id="prankCard">
+    <div class="prank-emoji">😜</div>
+    <div class="prank-title">바보래요~~</div>
+    <div class="prank-sub">메롱! 진짜 줄 줄 알았지?</div>
+  </div>
+
+  <script>
+    function revealPrank() {
+      document.getElementById('giftCard').style.display = 'none';
+      document.getElementById('prankCard').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
