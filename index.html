@@ -4,6 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>선물이 도착했습니다!</title>
+
+  <!-- 파비콘 -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- 미리보기(OG) 이미지 -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xn--2l7bi8e.ggm.kr/">
+  <meta property="og:title" content="선물이 도착했습니다!">
+  <meta property="og:description" content="🎁 선물함에서 받아보세요">
+  <meta property="og:image" content="https://xn--2l7bi8e.ggm.kr/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://xn--2l7bi8e.ggm.kr/og.png">
+
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
     body {
@@ -32,9 +46,9 @@
       font-size: 16px;
     }
     .content { padding: 30px 20px; }
-    .gift-icon { font-size: 80px; margin-bottom: 15px; }
+    .gift-img { width: 100%; max-width: 220px; border-radius: 12px; display: block; margin: 0 auto 15px; }
     .brand { color: #888; font-size: 13px; margin-bottom: 5px; }
-    .title { font-size: 20px; font-weight: bold; color: #222; margin-bottom: 15px; }
+    .title { font-size: 20px; font-weight: bold; color: #222; margin-bottom: 25px; }
     .msg {
       background: #f9f9f9;
       padding: 12px;
@@ -80,10 +94,9 @@
   <div class="card" id="giftCard">
     <div class="header">🎁 선물이 도착했습니다</div>
     <div class="content">
-      <div class="gift-icon">🍗</div>
+      <img class="gift-img" src="og.png" alt="치킨 사진">
       <div class="brand">BHC 치킨</div>
       <div class="title">뿌링클 + 콜라 1.25L</div>
-      <div class="msg">"오늘 고생 많았어! 맛있는 치킨 먹고 힘내 😊"</div>
       <button class="btn" onclick="revealPrank()">선물함에서 받기</button>
     </div>
   </div>
